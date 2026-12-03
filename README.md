@@ -1,11 +1,5 @@
- ![logo](https://github.com/JuhiPathak23/JuhiPathak23/assets/73741643/a1720865-4800-42f7-a153-501b82da1b82)
-<p align="center">
-
 <h1 align="center">Hi, I'm Juhi Pathak 👋</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=22&center=true&vCenter=true&width=640&height=50&lines=Backend+Engineer+%40+Swiggy;I+build+money-critical+distributed+systems;Payments+%E2%86%92+Lending+%E2%86%92+Partner+Platforms;Java+%C2%B7+Spring+%C2%B7+Kafka+%C2%B7+Redis+%C2%B7+gRPC" alt="typing intro"/>
-</p>
+<p align="center"><b>Backend Engineer at Swiggy · Payments, Lending and Partner Platforms · Java, Spring, Kafka, Redis, gRPC</b></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/juhi-pathak/"><img src="https://img.shields.io/badge/LinkedIn-Juhi%20Pathak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -15,21 +9,15 @@
 
 ---
 
-## 🚀 About me
+## 🚀 What I do
 
-I'm a **Software Development Engineer at Swiggy** (since Sept 2024). I build and run backend systems where correctness matters because real money and credit decisions flow through them, handling millions of transactions a day.
-
-In about two years I've worked across three domains:
+I build backend systems where correctness matters. **480+ merged PRs across 30+ production repositories.**
 
 | Domain | What I worked on |
 | :-- | :-- |
 | 💳 **Payments** | UPI, cards and wallet flows; Kafka-based reconciliation for stuck transactions; legacy-service migration; direct gateway integration; circuit-breaker tuning |
 | 🏦 **Lending** | Built a consumer-lending stack from near-zero: consent APIs, application state machine, KYC auto-fill, e-sign/OTP, multi-lender integrations and lead routing |
 | 🍽️ **Partner platform** | Permissioning with role-safety guarantees, finance-API hardening, LLM-powered support tooling, business-metrics observability |
-
-**480+ merged PRs across 30+ production repositories.** I care about reliability, observability and alerts people actually act on.
-
----
 
 ## 🛠️ Tech I work with
 
@@ -59,30 +47,19 @@ In about two years I've worked across three domains:
 
 ---
 
+## 🧪 Things I've built
+
+- **EcoParali**: community platform for sustainable stubble management (Flask, PostgreSQL, OAuth)
+- **AI Log Analysis Assistant**: LLM summarization, embeddings and vector search over backend logs for anomaly detection
+
+> Work at Swiggy is in private repositories.
+
 ## 🏆 Highlights
 
 - 📜 **Patent** granted by the Government of India (July 2024)
-- 🥇 **State Winner**, Hackfest'24 by SAP, for **EcoParali** (smart stubble management platform)
+- 🥇 **State Winner**, SAP Hackfest'24, for EcoParali
 - 🌟 **Yukti Innovation Challenge**: National Finalist
-- 🥇 **1st place**, Cognizant Digital Nurture Ideathon, which led to an SDE internship
-- 🎓 **Google DSC Lead** (2023–24) · **AWS AI/ML Scholar** · **IEEE** Student Branch Secretary (2024)
-- 👩‍🏫 Mentor at **GirlScript Summer of Code 2024**
-- 📄 Published a research paper on sustainability and environmental welfare
-- 💼 LinkedIn Top Voice ×14
-- 🧠 B.Tech CSE, **9.0 CGPA** · Class XII: 98.4% · Class X: 98.2%
-
----
-
-## 🧪 Things I've built
-
-- **Reconciliation engine** (Payments): a Kafka consumer that auto-resolves payments stuck between gateway and ledger, closing money-leak gaps without manual triage
-- **Multi-lender lending platform**: consent and application APIs, KYC auto-fill, and lender integrations with lead ranking and dedupe
-- **AI Log Analysis Assistant**: LLM summarization, embeddings and vector search over backend logs for anomaly detection
-- **EcoParali**: community platform for sustainable stubble management (Flask, PostgreSQL, OAuth)
-
-> Work at Swiggy is in private repositories. Happy to walk through designs and trade-offs in an interview.
-
----
+- 🎓 B.Tech CSE, **9.0 CGPA** · Google DSC Lead (2023–24) · AWS AI/ML Scholar
 
 ## 🏁 Competitive programming
 
@@ -92,10 +69,6 @@ In about two years I've worked across three domains:
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/pathakkakul/)
 
 ---
-
-## 🎨 Beyond code
-
-I write poems and articles ([Medium](https://medium.com/@pathakkakul)), design graphics, play guitar and piano, and read a lot. Harry Potter fan, obviously. ⚡
 
 ---
 
